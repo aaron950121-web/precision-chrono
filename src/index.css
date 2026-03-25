@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #004d64;
+  --color-primary-container: #006684;
+  --color-on-primary: #ffffff;
+  --color-secondary: #536166;
+  --color-secondary-container: #d6e5eb;
+  --color-tertiary: #005045;
+  --color-tertiary-container: #006a5c;
+  --color-tertiary-fixed: #9ff2e0;
+  --color-on-tertiary-fixed: #00201b;
+  --color-on-tertiary-fixed-variant: #005046;
+  --color-surface: #f7f9fc;
+  --color-surface-container: #eceef1;
+  --color-surface-container-low: #f2f4f6;
+  --color-surface-container-high: #e6e8eb;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-surface: #181c1e;
+  --color-on-surface-variant: #3f484d;
+  --color-outline: #70787e;
+  --color-outline-variant: #bfc8cd;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+
+  --font-headline: "Manrope", sans-serif;
+  --font-body: "Inter", sans-serif;
+  
+  --radius-2xl: 1rem;
+  --radius-3xl: 1.5rem;
+  --radius-4xl: 2rem;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-body antialiased;
+  }
+}
+
+.clock-gradient {
+  background: linear-gradient(135deg, #004d64 0%, #006684 100%);
+}
+
+.editorial-shadow {
+  box-shadow: 0 20px 40px rgba(0, 77, 100, 0.08);
+}
